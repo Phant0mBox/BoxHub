@@ -1,14 +1,12 @@
 [
   {
     "name": "PhantomRecon",
-    "url": "PhantomRecon/info.json"
+    "info_url": "PhantomRecon/info.json",
+    "zip_url": "PhantomRecon/PhantomReconPackage.zip"
   },
   {
     "name": "PhantomTerminal",
-    "url": "PhantomTerminal/info.json"
-  },
-  {
-    "name": "OnionRAT",
-    "url": "OnionRAT/info.json"
+    "info_url": "PhantomTerminal/info.json",
+    "zip_url": "PhantomTerminal/PhantomTerminalPackage.zip"
   }
 ]
