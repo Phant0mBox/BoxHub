@@ -1,0 +1,14 @@
+{
+  "id": "test-id",
+  "name": "test-name",
+  "version": "0.0.1",
+  "description": "test description for this project",
+  "category": "test-category",
+  "author": "test-author",
+  "download": {
+    "zip_url": "test/testPackage.zip"
+  },
+  "requirements": {
+    "os": ["test-os"]
+  }
+}
