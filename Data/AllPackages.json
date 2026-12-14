@@ -1,1 +1,14 @@
-
+[
+  {
+    "name": "PhantomRecon",
+    "url": "PhantomRecon/info.json"
+  },
+  {
+    "name": "PhantomTerminal",
+    "url": "PhantomTerminal/info.json"
+  },
+  {
+    "name": "OnionRAT",
+    "url": "OnionRAT/info.json"
+  }
+]
